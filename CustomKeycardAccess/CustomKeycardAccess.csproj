@@ -12,7 +12,7 @@
   </PropertyGroup> 
 
   <ItemGroup>
-    <PackageReference Include="ExMod.Exiled" Version="9.14.2" />
+    <PackageReference Include="ExMod.Exiled" Version="10.0.0-beta1" />
     <Reference Include="UnityEngine.CoreModule" HintPath="/mnt/Disk3/SteamLibrary/steamapps/common/SCP Secret Laboratory Dedicated Server/SCPSL_Data/Managed/UnityEngine.CoreModule.dll" />
   </ItemGroup>
 

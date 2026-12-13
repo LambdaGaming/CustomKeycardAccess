@@ -58,11 +58,16 @@ CheckpointArmoryB
 Airlock
 Scp173NewGate
 EscapeFinal
-Scp106Checkpoint
+ElevatorServerRoom
+Hcz127Lab
 ServerRoomCloset
+Scp106Checkpoint
 TestRoom
 PlantsCloset
 Checkpoint
+GateAArmory
+HczLoadingBay
+SpawnableUnsecuredGate
 
 ## Keycards
 ID |
@@ -79,10 +84,10 @@ KeycardMTFCaptain
 KeycardFacilityManager
 KeycardChaosInsurgency
 KeycardO5
+KeycardCustomTaskForce
+KeycardCustomSite02
 KeycardCustomManagement
 KeycardCustomMetalCase
-KeycardCustomSite02
-KeycardCustomTaskForce
 
 # Building
  The project files are intended to be built using either the command line or VSCode with the C# Dev Tools extension, but Visual Studio should work too. You will need to have the SCP:SL dedicated server and .NET SDK 8 or above installed. You will also need to change the reference paths in the .csproj file to the location of your dedicated server.

@@ -1,8 +1,7 @@
 ﻿using Exiled.API.Enums;
 using Exiled.API.Features.Doors;
 using Exiled.Events.EventArgs.Player;
-using System;
-using System.Collections.Generic;
+using InventorySystem.Items;
 
 namespace CustomKeycardAccess;
 
