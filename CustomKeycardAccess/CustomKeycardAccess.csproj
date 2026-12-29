@@ -12,7 +12,9 @@
   </PropertyGroup> 
 
   <ItemGroup>
-    <PackageReference Include="ExMod.Exiled" Version="10.0.0-beta1" />
+    <PackageReference Include="Northwood.LabAPI" Version="2.0.0-beta.2" />
+    <Reference Include="CommandSystem.Core" HintPath="/mnt/Disk3/SteamLibrary/steamapps/common/SCP Secret Laboratory Dedicated Server/SCPSL_Data/Managed/CommandSystem.Core.dll" />
+    <Reference Include="Northwood.SCPSL" HintPath="/mnt/Disk3/SteamLibrary/steamapps/common/SCP Secret Laboratory Dedicated Server/SCPSL_Data/Managed/Northwood.SCPSL.dll" />
     <Reference Include="UnityEngine.CoreModule" HintPath="/mnt/Disk3/SteamLibrary/steamapps/common/SCP Secret Laboratory Dedicated Server/SCPSL_Data/Managed/UnityEngine.CoreModule.dll" />
   </ItemGroup>
 

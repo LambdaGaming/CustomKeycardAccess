@@ -1,26 +1,29 @@
-﻿using Exiled.API.Features;
-using events = Exiled.Events.Handlers;
+﻿using LabApi.Events.CustomHandlers;
+using LabApi.Features;
+using LabApi.Loader.Features.Plugins;
 
 namespace CustomKeycardAccess;
 
-public class Plugin : Plugin<Config>
+internal class CustomKeycardAccess : Plugin<Config>
 {
-	private EventHandlers EventHandlers;
-	public override Version Version { get; } = new Version( 1, 3, 2 );
-	public override Version RequiredExiledVersion { get; } = new Version( 10, 0, 0 );
+	public override string Name => "Custom Keycard Access";
+	public override string Description => "Change what keycards open what doors";
 	public override string Author { get; } = "OPGman";
+    public override Version Version => new( 2, 0, 0 );
+    public override Version RequiredApiVersion { get; } = new Version( LabApiProperties.CompiledVersion );
 
-	public override void OnEnabled()
+	public static CustomKeycardAccess Instance = null!;
+	public EventHandlers Events { get; } = new();
+
+	public override void Enable()
 	{
-		base.OnEnabled();
-		EventHandlers = new EventHandlers( this );
-		events.Player.InteractingDoor += EventHandlers.OnDoorInteract;
+		Instance = this;
+		CustomHandlersManager.RegisterEventsHandler( Events );
 	}
 
-	public override void OnDisabled()
+	public override void Disable()
 	{
-		base.OnDisabled();
-		events.Player.InteractingDoor -= EventHandlers.OnDoorInteract;
-		EventHandlers = null;
+		Instance = null!;
+		CustomHandlersManager.UnregisterEventsHandler( Events );
 	}
 }
